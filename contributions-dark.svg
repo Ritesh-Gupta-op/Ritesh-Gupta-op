@@ -261,8 +261,8 @@
     <circle cx="404" cy="37" r="4" fill="#161b22" data-date="2026-07-20" data-level="0">
       <title>2026-07-20: activity level 0/4</title>
     </circle>
-    <circle cx="416" cy="37" r="4" fill="#006d32" data-date="2026-07-27" data-level="2">
-      <title>2026-07-27: activity level 2/4</title>
+    <circle cx="416" cy="37" r="4" fill="#0e4429" data-date="2026-07-27" data-level="1">
+      <title>2026-07-27: activity level 1/4</title>
     </circle>
     <circle cx="428" cy="37" r="4" fill="#161b22" data-date="2026-08-03" data-level="0">
       <title>2026-08-03: activity level 0/4</title>
@@ -270,8 +270,8 @@
     <circle cx="440" cy="37" r="4" fill="#161b22" data-date="2026-08-10" data-level="0">
       <title>2026-08-10: activity level 0/4</title>
     </circle>
-    <circle cx="452" cy="37" r="4" fill="#26a641" data-date="2026-08-17" data-level="3">
-      <title>2026-08-17: activity level 3/4</title>
+    <circle cx="452" cy="37" r="4" fill="#006d32" data-date="2026-08-17" data-level="2">
+      <title>2026-08-17: activity level 2/4</title>
     </circle>
     <circle cx="464" cy="37" r="4" fill="#161b22" data-date="2026-08-24" data-level="0">
       <title>2026-08-24: activity level 0/4</title>
@@ -693,8 +693,8 @@
     <circle cx="224" cy="73" r="4" fill="#161b22" data-date="2026-04-09" data-level="0">
       <title>2026-04-09: activity level 0/4</title>
     </circle>
-    <circle cx="236" cy="73" r="4" fill="#006d32" data-date="2026-04-16" data-level="2">
-      <title>2026-04-16: activity level 2/4</title>
+    <circle cx="236" cy="73" r="4" fill="#0e4429" data-date="2026-04-16" data-level="1">
+      <title>2026-04-16: activity level 1/4</title>
     </circle>
     <circle cx="248" cy="73" r="4" fill="#161b22" data-date="2026-04-23" data-level="0">
       <title>2026-04-23: activity level 0/4</title>
@@ -858,8 +858,8 @@
     <circle cx="248" cy="85" r="4" fill="#161b22" data-date="2026-04-24" data-level="0">
       <title>2026-04-24: activity level 0/4</title>
     </circle>
-    <circle cx="260" cy="85" r="4" fill="#006d32" data-date="2026-05-01" data-level="2">
-      <title>2026-05-01: activity level 2/4</title>
+    <circle cx="260" cy="85" r="4" fill="#0e4429" data-date="2026-05-01" data-level="1">
+      <title>2026-05-01: activity level 1/4</title>
     </circle>
     <circle cx="272" cy="85" r="4" fill="#161b22" data-date="2026-05-08" data-level="0">
       <title>2026-05-08: activity level 0/4</title>
@@ -915,8 +915,8 @@
     <circle cx="476" cy="85" r="4" fill="#161b22" data-date="2026-09-04" data-level="0">
       <title>2026-09-04: activity level 0/4</title>
     </circle>
-    <circle cx="488" cy="85" r="4" fill="#006d32" data-date="2026-09-11" data-level="2">
-      <title>2026-09-11: activity level 2/4</title>
+    <circle cx="488" cy="85" r="4" fill="#0e4429" data-date="2026-09-11" data-level="1">
+      <title>2026-09-11: activity level 1/4</title>
     </circle>
     <circle cx="500" cy="85" r="4" fill="#161b22" data-date="2026-09-18" data-level="0">
       <title>2026-09-18: activity level 0/4</title>
@@ -936,8 +936,8 @@
     <circle cx="560" cy="85" r="4" fill="#0e4429" data-date="2026-10-23" data-level="1">
       <title>2026-10-23: activity level 1/4</title>
     </circle>
-    <circle cx="572" cy="85" r="4" fill="#006d32" data-date="2026-10-30" data-level="2">
-      <title>2026-10-30: activity level 2/4</title>
+    <circle cx="572" cy="85" r="4" fill="#0e4429" data-date="2026-10-30" data-level="1">
+      <title>2026-10-30: activity level 1/4</title>
     </circle>
     <circle cx="584" cy="85" r="4" fill="#0e4429" data-date="2026-11-06" data-level="1">
       <title>2026-11-06: activity level 1/4</title>
