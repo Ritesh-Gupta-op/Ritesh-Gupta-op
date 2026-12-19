@@ -270,8 +270,8 @@
     <circle cx="440" cy="37" r="4" fill="#161b22" data-date="2026-08-10" data-level="0">
       <title>2026-08-10: activity level 0/4</title>
     </circle>
-    <circle cx="452" cy="37" r="4" fill="#006d32" data-date="2026-08-17" data-level="2">
-      <title>2026-08-17: activity level 2/4</title>
+    <circle cx="452" cy="37" r="4" fill="#26a641" data-date="2026-08-17" data-level="3">
+      <title>2026-08-17: activity level 3/4</title>
     </circle>
     <circle cx="464" cy="37" r="4" fill="#161b22" data-date="2026-08-24" data-level="0">
       <title>2026-08-24: activity level 0/4</title>
@@ -1115,6 +1115,9 @@
     </circle>
     <circle cx="644" cy="97" r="4" fill="#0e4429" data-date="2026-12-12" data-level="1">
       <title>2026-12-12: activity level 1/4</title>
+    </circle>
+    <circle cx="656" cy="97" r="4" fill="#39d353" data-date="2026-12-19" data-level="4">
+      <title>2026-12-19: activity level 4/4</title>
     </circle>
     <text x="0" y="28" fill="#8b949e" font-family="sans-serif" font-size="9">Sun</text>
     <text x="0" y="40" fill="#8b949e" font-family="sans-serif" font-size="9">Mon</text>
